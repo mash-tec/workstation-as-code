@@ -34,6 +34,8 @@ venv/
 .vault_pass
 .vault_password
 vault_password.txt
+secrets/
+.secrets/
 
 # Logs
 *.log
