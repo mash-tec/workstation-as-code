@@ -1,0 +1,48 @@
+# Vim
+[._]*.sw[a-p]
+[._]s[a-w][a-z]
+*.un~
+Session.vim
+.netrwhist
+
+# Editor backups
+*~
+*.bak
+*.orig
+*.tmp
+
+# IDEs and editors
+.vscode/
+.idea/
+.history/
+
+# Ansible
+*.retry
+.ansible/
+ansible.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local environment
+.env
+.env.*
+.vault_pass
+.vault_password
+vault_password.txt
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+.directory
+
+# Temporary directories
+.cache/
+.tmp/
