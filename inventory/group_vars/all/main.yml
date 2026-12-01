@@ -1,0 +1,9 @@
+---
+# Unterstützte Betriebssysteme
+workstation_supported_distribution: Debian
+workstation_supported_distribution_major_version: "13"
+
+# Benutzerumgebung
+workstation_user: "{{ ansible_facts['user_id'] }}"
+workstation_user_home: "{{ ansible_facts['user_dir'] }}"
+workstation_user_shell: /bin/bash
